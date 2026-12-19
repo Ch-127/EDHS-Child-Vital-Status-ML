@@ -19,7 +19,7 @@ Gradient Boosting was selected as the final model, with performance interpreted 
 
 ## Repository contents
 
-- `EDHS_Child_Vital_Status_Analysis_Cleaned_No_Duplicates.ipynb`: cleaned analysis notebook.
+- `EDHS_Child_Vital_Status_Analysis_.ipynb`: cleaned analysis notebook.
 
 ## Data availability
 
@@ -30,8 +30,8 @@ The EDHS microdata are not included in this repository. Researchers should obtai
 The notebook documents the analysis workflow. Access to the required datasets and compatible software packages is necessary to reproduce the results.
 
 ## Author
-Chalachew Gashu Animut
-Department of Statistics
-College of Natural and Computational Science 
+Chalachew Gashu Animut,
+Department of Statistics,
+College of Natural and Computational Science, 
 Oda Bultum University 
 Chiro, Ethiopia 
